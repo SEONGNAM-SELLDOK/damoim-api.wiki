@@ -5,6 +5,9 @@
 ## 기획문서
   - [와이어 프레임](https://github.com/SEONGNAM-SELLDOK/damoim-api/wiki/document)
 
+## 오프라인 모임
+  - [1주차,2/20](https://github.com/SEONGNAM-SELLDOK/damoim-api/wiki/record_1)
+
 ## 목적
   - 개발자 커뮤니티가 많지 않다.
   - 기능이 다양하지 않다
