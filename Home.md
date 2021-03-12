@@ -8,6 +8,7 @@
 ## 오프라인 모임
   - [1주차,2/20](https://github.com/SEONGNAM-SELLDOK/damoim-api/wiki/record_1)
   - [2주차,3/06](https://github.com/SEONGNAM-SELLDOK/damoim-api/wiki/record_2)
+  - [3주차,3/13](https://github.com/SEONGNAM-SELLDOK/damoim-api/wiki/record_3)
 
 ## 목적
   - 개발자 커뮤니티가 많지 않다.
